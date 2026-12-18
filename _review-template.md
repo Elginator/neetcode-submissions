@@ -2,7 +2,6 @@
 - **Pattern:** 
 - **Difficulty:** Easy / Medium / Hard
 - **Date:** YYYY-MM-DD
-- **Next review:** YYYY-MM-DD *(+3d / +1w / +2w)*
 
 ## The "Why" (Core Insight)
 - What is the trick or invariant that makes the optimal solution work?
